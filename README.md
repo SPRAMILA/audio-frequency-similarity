@@ -23,9 +23,12 @@ to determine how similar they are.
 - Similarity score between the two audio files
 
 ## Sample Output
-![Frequency Comparison](output.png)
+time.png
+frequency.png
+output.png
 
 ## How to Run
 ```bash
 pip install librosa numpy matplotlib scipy
+
 python audio_compare.pyS
